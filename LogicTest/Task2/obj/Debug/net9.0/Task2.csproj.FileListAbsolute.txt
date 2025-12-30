@@ -1,0 +1,15 @@
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\obj\Debug\net9.0\Task2.GeneratedMSBuildEditorConfig.editorconfig
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\obj\Debug\net9.0\Task2.AssemblyInfoInputs.cache
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\obj\Debug\net9.0\Task2.AssemblyInfo.cs
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\obj\Debug\net9.0\Task2.csproj.CoreCompileInputs.cache
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\obj\Debug\net9.0\Task2.sourcelink.json
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\bin\Debug\net9.0\Task2.exe
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\bin\Debug\net9.0\Task2.deps.json
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\bin\Debug\net9.0\Task2.runtimeconfig.json
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\bin\Debug\net9.0\Task2.dll
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\bin\Debug\net9.0\Task2.pdb
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\obj\Debug\net9.0\Task2.dll
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\obj\Debug\net9.0\refint\Task2.dll
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\obj\Debug\net9.0\Task2.pdb
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\obj\Debug\net9.0\Task2.genruntimeconfig.cache
+F:\Test-Winter-Wolf\Test-Winter-Wolf\LogicTest\Task2\obj\Debug\net9.0\ref\Task2.dll
